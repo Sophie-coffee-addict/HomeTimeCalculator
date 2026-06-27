@@ -36,7 +36,7 @@ struct ContentView: View {
     }
     
     private var finishTime: Date {
-        let totalMinutes = (workDurationHours * 60) + 30 + lunchMinutes + commuteMinutes + gymMinutes
+        let totalMinutes = (workDurationHours * 60) + lunchMinutes + commuteMinutes + gymMinutes
         return Calendar.current.date(byAdding: .minute, value: totalMinutes, to: startTime) ?? startTime
     }
     
